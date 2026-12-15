@@ -458,7 +458,7 @@ and the command line interface may still change between minor versions.
 
 ## License
 
-Apache License 2.0, see [LICENSE](LICENSE).
+Private research and training project. The original code is available under the [MIT License](LICENSE).
 
 The Apple profile schemas this tool validates against come from
 [apple/device-management](https://github.com/apple/device-management) and are
